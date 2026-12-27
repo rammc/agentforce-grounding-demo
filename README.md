@@ -394,6 +394,10 @@ the AL-3000 / AL-3500 pump series do not exist; ATEX certificate numbers follow
 the real DEKRA EXAM GmbH naming pattern but are entirely invented.
 Resemblance to real products or certifications is unintentional.
 
+## Release notes
+
+See the [changelog](CHANGELOG.md).
+
 ## License
 
 MIT. Use freely for demos, training, evaluation. If adopting in production:
